@@ -37,11 +37,11 @@ AI turns your days into daily, weekly and monthly accomplishments. Save them, an
 2. **Every week:** AI drafts your Weekly Accomplishments.
 3. **Every month:** AI drafts your Monthly Accomplishments.
 
-![Example Daily Accomplishments one-pager: morning, afternoon, evening and rest, with a memo of what is completed, in progress and the support needed](example-day.jpg)
+![My Accomplishments, Today: what I finished, follow-through, where the time went, and my day in review with next steps](example-day.jpg)
 
-![Example Weekly Accomplishments one-pager: key takeaways, my accomplishments, next steps and support needed](example-week.jpg)
+![My Accomplishments, Week: my wins, what is still open, and my week in review](example-week.jpg)
 
-![Example Monthly Accomplishments one-pager: key takeaways, my accomplishments, next steps and support needed](example-month.jpg)
+![My Accomplishments, Month: the month at a glance, with key takeaways and next steps](example-month.jpg)
 
 Share each one as a PDF, a PowerPoint slide or an email.
 
