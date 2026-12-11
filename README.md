@@ -8,7 +8,7 @@ An AI-assisted planner for work and life. Plan what matters, make progress on yo
 
 **[See the App →](https://wei-wei-hu.github.io/the-atelier/)** · **[Start Free Trial →](https://wei-wei-hu.github.io/the-atelier/app/)**
 
-![The Atelier: the home page with Overview, My Plan and My Accomplishments](app-home.jpg)
+![The Atelier: the home page with Overview, Plan, Wins and Shop](app-home.jpg)
 
 ## Why I created The Atelier
 
@@ -17,15 +17,15 @@ An AI-assisted planner for work and life. Plan what matters, make progress on yo
 
 ## How The Atelier works
 
-![My Plan: eight steps, from About Me to My Plan for Tomorrow](app-my-plan.jpg)
+![My Day: six small boxes for the day, and what AI makes from them](app-my-plan.jpg)
 
-### Set My Week
+### About Me and My Week
 
-Tell us a little about you, your goals for the week at work and in life, and the tasks and routines you come back to.
+Tell me a little about you once. Then put your whole week on one sticky wall: goals, things not to forget, and each day, in your own words.
 
-### Plan and Review My Day
+### My Day
 
-Set today’s focus and plan your morning, afternoon and evening. At the end of the day, review it, note the support you need and prepare tomorrow.
+Six small boxes: what you did, read, lived, thought of, learned, and how you slept. Write only what comes to mind, add a photo if you like, and AI turns it into wins and next steps.
 
 ### My Accomplishments
 
